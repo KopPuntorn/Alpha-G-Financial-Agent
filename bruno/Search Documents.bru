@@ -1,0 +1,23 @@
+meta {
+  name: Search Documents
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/search
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "query": "stock market analysis",
+    "threshold": 0.5,
+    "count": 5
+  }
+}

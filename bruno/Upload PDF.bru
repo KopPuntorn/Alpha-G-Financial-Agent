@@ -1,0 +1,15 @@
+meta {
+  name: Upload PDF
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/upload
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  file: @file(sample.pdf)
+}
